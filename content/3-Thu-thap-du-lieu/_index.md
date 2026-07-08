@@ -132,12 +132,12 @@ Hàm này sẽ được kích hoạt (Trigger) tự động mỗi khi có tin nh
 
 1. Tạo hàm Lambda mới: `Ingestor_Lambda`.
 2. Trong phần **Add trigger**, chọn nguồn là **SQS**, trỏ đến `YoutubeVideoQueue` vừa tạo.
-![Add Trigger](/aws-fcj-youtube-sentinel/images/3-Thu-thap-du-lieu/Lambda-Ingestor-1.png)
-![Add Trigger](/aws-fcj-youtube-sentinel/images/3-Thu-thap-du-lieu/Lambda-Ingestor-2.png)
-![Add Trigger](/aws-fcj-youtube-sentinel/images/3-Thu-thap-du-lieu/Lambda-Ingestor-3.png)
+![Add Trigger](/aws-fcj-youtube-sentinel/images/youtube/3-Thu-thap-du-lieu/Lambda-Ingestor-1.png)
+![Add Trigger](/aws-fcj-youtube-sentinel/images/youtube/3-Thu-thap-du-lieu/Lambda-Ingestor-2.png)
+![Add Trigger](/aws-fcj-youtube-sentinel/images/youtube/3-Thu-thap-du-lieu/Lambda-Ingestor-3.png)
    
 3. Cài đặt **timeout** để **Ingestor** có thời gian chạy.
-![Timeout](/aws-fcj-youtube-sentinel/images/3-Thu-thap-du-lieu/Lambda-Ingestor-1-1.png)
+![Timeout](/aws-fcj-youtube-sentinel/images/youtube/3-Thu-thap-du-lieu/Lambda-Ingestor-1-1.png)
    
 4. Dán đoạn code cào dữ liệu tối ưu dưới đây:
 
